@@ -3,6 +3,9 @@ Automatically runs /queue when you join the server.
 
 ## Support Hud
 Displays the session queue aswell as any support questions in the last 10 minutes on your hud. If you are in a session it also shows how long the session has been and the original reason for requesting the session.
+<br>
+<br>
+<img width="1000" height="610" alt="Screenshot from 2026-03-29 16-59-04" src="https://github.com/user-attachments/assets/a2c8c1a5-5b1d-4c68-9f28-89002221d47a" />
 
 
 # SrHelper 
