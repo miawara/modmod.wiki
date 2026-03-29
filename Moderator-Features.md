@@ -5,7 +5,7 @@ Clicking on reports also automatically adds them to the tracker, sends you to th
 Tracked players are drawn with an outline on your HUD, as well as a hit range indicator that shows their entity interaction range and turns green if any player is within their range. <br>(Note: this should be used only as a guide to determining if someone is reaching because it doesn't take into account ping or lag, and certain timings for attacking will appear to be outside of the players range even though its legitimate)
 <br><br>
 
-<img width="1120" height="700" alt="Screenshot from 2026-03-23 11-59-00" src="https://github.com/user-attachments/assets/6433f1db-f0d6-4ab1-9f3b-87374f552951" />
+<img style="height: auto;" alt="Screenshot from 2026-03-23 11-59-00" src="https://github.com/user-attachments/assets/6433f1db-f0d6-4ab1-9f3b-87374f552951" />
 
 <br>
 <br>
@@ -22,7 +22,7 @@ Player history is determined by matching certain keywords and regex patterns wit
  -  Plot Ad Misuse \[PLOT_AD]
  -  Filter Bypass \[FILTER_BYPASS]
 <br>
-<img width="1120" height="700" alt="Screenshot from 2026-03-29 16-09-58" src="https://github.com/user-attachments/assets/d1d6876d-1039-4ead-968e-c6a4634ac233" />
+<img style="height: auto;" alt="Screenshot from 2026-03-29 16-09-58" src="https://github.com/user-attachments/assets/d1d6876d-1039-4ead-968e-c6a4634ac233" />
 
 
 ## Report Screen
@@ -35,6 +35,6 @@ The default keybind for opening the moderator shortcut screen is `[O]`, and open
 Additionally clicking on a report sets its status to `HANDLED`, if another moderator says `on it` in modchat then the most recent report will also be set to handled. You can enable a setting in the mod options to automatically say something in modchat upon clicking on the report.
 <br>
 <br>
-<img width="1120" height="700" alt="Screenshot from 2026-03-27 20-11-40" src="https://github.com/user-attachments/assets/f21c8f99-0578-4bbd-9f3c-1c6aa6f75e5b" />
+<img style="height: auto;" alt="Screenshot from 2026-03-27 20-11-40" src="https://github.com/user-attachments/assets/f21c8f99-0578-4bbd-9f3c-1c6aa6f75e5b" />
 
 
