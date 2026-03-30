@@ -31,8 +31,9 @@ The default keybind for opening the moderator shortcut screen is `[O]`, and open
  - /history \<name> 9999
  - /server \<node>
  - /tp \<name>
-<br>
-Additionally clicking on a report sets its status to `HANDLED`, if another moderator says `on it` in modchat then the most recent report will also be set to handled. You can enable a setting in the mod options to automatically say something in modchat upon clicking on the report.
+
+
+Additionally clicking on a report sets its status to `HANDLED`. If you have `report_msg_hash` enabled, clicking on a report will send `handling report ID=$HASH` where `$HASH` is a hash of the report data. If you recieve this message in modchat the report matching that hash will be set to handled. 
 <br>
 <br>
 <img style="height: auto;" alt="Screenshot from 2026-03-27 20-11-40" src="https://github.com/user-attachments/assets/f21c8f99-0578-4bbd-9f3c-1c6aa6f75e5b" />
