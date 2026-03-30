@@ -1,3 +1,6 @@
+## Aliases
+ - /cs \<id> (/support spectate-code \<id>)
+
 ## Auto /queue
 Automatically runs /queue when you join the server.
 
@@ -14,8 +17,6 @@ Shows messages from helpers on the same node in bright text (by default it shows
 
 ## Code Specatate **\[DEPRECATED]** 
 (devs removed ability to see code chest contents)
-
-Use /cs <id> to code-spectate a plot.
 Shows code chest contents while you are looking at a code chest, full code function sign names, and allows you to right click on call functions to teleport to their function lines.
 
 
