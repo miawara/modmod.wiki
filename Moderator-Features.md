@@ -36,7 +36,6 @@ The default keybind for opening the moderator shortcut screen is `[O]`, and open
 Additionally clicking on a report sets its status to `HANDLED`. If you have `report_msg_hash` enabled, clicking on a report will send `handling report ID=$HASH` where `$HASH` is a hash of the report data. If you recieve this message in modchat the report matching that hash will be set to handled. 
 <br>
 <br>
-
-<img style="height: auto;" alt="Screenshot from 2026-03-29 19-37-59" src="https://github.com/user-attachments/assets/155eff0b-883b-4f2b-80f1-575d8496c422" />
+<img style="height: auto;" alt="Screenshot from 2026-03-29 19-41-52" src="https://github.com/user-attachments/assets/9391880e-b728-46a0-aa76-acf2242e5c65" />
 
 
