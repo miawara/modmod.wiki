@@ -22,8 +22,7 @@ Player history is determined by matching certain keywords and regex patterns wit
  -  Plot Ad Misuse \[PLOT_AD]
  -  Filter Bypass \[FILTER_BYPASS]
 <br>
-<img style="height: auto;" alt="Screenshot from 2026-03-29 16-09-58" src="https://github.com/user-attachments/assets/d1d6876d-1039-4ead-968e-c6a4634ac233" />
-<img style="height: auto;"  alt="Screenshot from 2026-03-30 15-00-38" src="https://github.com/user-attachments/assets/b669c5ad-3907-4710-a51d-dac38ccf1302" />
+<img style="height: auto;" alt="Screenshot from 2026-03-30 15-21-32" src="https://github.com/user-attachments/assets/f1c09fad-549b-4aa0-81e2-8af7958c41c8" />
 
 
 ## Report Screen
