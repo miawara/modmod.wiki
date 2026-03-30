@@ -1,3 +1,6 @@
+## Aliases
+ - /mv (/mod vanish)
+
 ## Player Tracking
 Use `/track <player_name>` to add a player to the tracker list, and use `/track clear` to clear the tracker list.
 Clicking on reports also automatically adds them to the tracker, sends you to their server and teleports you to them as well as alt checking their account.
