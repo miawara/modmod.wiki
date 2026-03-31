@@ -20,7 +20,7 @@ The default keybind for opening the moderator shortcut screen is `[X]`, and open
 Player history is determined by matching certain keywords and regex patterns with a player's /history, which may not always be accurate as punishment reasons are not always consistent. Punishment entries that contain special formatting or characters like newline characters, or punishments given to yourself are discarded.
 <br>
 <br>
-**NOTE:** The following punishments are not counted for punishment severity after `14 days`:
+**NOTE:** The following punishments are not counted for punishment severity after `30 days`:
  -  Spamming \[SPAMMING]
  -  Plot Ad Misuse \[PLOT_AD]
  -  Filter Bypass \[FILTER_BYPASS]
