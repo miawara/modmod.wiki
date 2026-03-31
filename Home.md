@@ -1,5 +1,5 @@
 # Set Up
-Your first time using this mod and joining the server the mod will automatically detect your staff permissions and enable / disable moderator / support features depending on your permissions.
+When you join the server the mod will automatically detect your staff permissions and enable / disable moderator / support features depending on your permissions. You may need to rejoin DF or restart your game since commands a re-registered when you join the server.
 <br><br>
 This mod requires [YACL >= 3.8.2](https://modrinth.com/mod/yacl/versions?g=1.21.11)<br>
 Mod config settings can be configured either with [Mod Menu](https://modrinth.com/mod/modmenu/versions?g=1.21.11) or by running `/modmod`  
