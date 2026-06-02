@@ -1,5 +1,7 @@
 ## Aliases
  - /mv (/mod vanish)
+ - /tcmv (/track clear && /mod vanish)
+
 
 ## Player Tracking
 Use `/track <player_name>` to add a player to the tracker list, and use `/track clear` to clear the tracker list.
